@@ -1,0 +1,20 @@
+06/10/2026-21:46:10.485980  [**] [1:10001:1] netflix.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:54994 -> 44.234.232.238:80
+06/10/2026-21:46:16.977344  [**] [1:10002:1] google.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:59918 -> 142.250.105.101:80
+06/10/2026-21:46:23.280287  [**] [1:10003:1] youtube.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:58326 -> 108.177.122.93:80
+06/10/2026-21:46:31.400376  [**] [1:10004:1] facebook.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:39224 -> 157.240.31.35:80
+06/10/2026-21:46:41.113600  [**] [1:10005:1] instagram.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:57138 -> 157.240.31.174:80
+06/10/2026-21:46:50.270780  [**] [1:10006:1] amazon.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:40890 -> 98.82.161.185:80
+06/10/2026-21:46:55.420188  [**] [1:10007:1] wikipedia.org access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:38122 -> 103.102.166.224:80
+06/10/2026-21:47:03.320822  [**] [1:10008:1] microsoft.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:38062 -> 150.171.110.136:80
+06/10/2026-21:47:10.147872  [**] [1:10009:1] github.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:50332 -> 20.200.245.247:80
+06/10/2026-21:47:15.806440  [**] [1:10010:1] apple.com access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:52524 -> 17.253.144.10:80
+06/10/2026-21:47:28.109625  [**] [1:10011:1] naver.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:60552 -> 223.130.192.248:443
+06/10/2026-21:47:34.946829  [**] [1:10012:1] cnn.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:57380 -> 151.101.131.5:443
+06/10/2026-21:47:41.634007  [**] [1:10013:1] korea.ac.kr TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:37092 -> 163.152.6.10:443
+06/10/2026-21:47:49.070331  [**] [1:10014:1] bbc.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:55490 -> 151.101.128.81:443
+06/10/2026-21:47:53.580356  [**] [1:10015:1] zoom.us TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:38966 -> 170.114.52.2:443
+06/10/2026-21:48:05.643985  [**] [1:10016:1] weather.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:50488 -> 23.49.154.150:443
+06/10/2026-21:48:12.389305  [**] [1:10017:1] notion.so TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:38304 -> 208.103.161.2:443
+06/10/2026-21:48:18.330899  [**] [1:10018:1] kakao.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:50784 -> 211.249.251.46:443
+06/10/2026-21:48:24.174126  [**] [1:10019:1] daum.net TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:41666 -> 121.53.105.193:443
+06/10/2026-21:48:29.637762  [**] [1:10020:1] cloudflare.com TLS access [**] [Classification: (null)] [Priority: 3] {TCP} 172.16.89.131:33582 -> 104.16.132.229:443
